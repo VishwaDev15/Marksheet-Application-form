@@ -1,0 +1,192 @@
+
+    body {
+        font-family: Arial, sans-serif;
+        background: #f7f7f7;
+        display: flex;
+        justify-content: center;
+        padding: 20px;
+    }
+
+    .grade-sheet {
+    width: 900px;
+    background: rgb(205, 236, 226);
+    border: 10px solid #ccc;
+    padding: 20px;
+    position: relative;
+}
+
+.grade-sheet::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('AUlogobg.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 300px; 
+    opacity: 0.4; /
+    z-index: 0;
+}
+
+.grade-sheet * {
+    position: relative;
+    z-index: 1;
+}
+
+
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 15px;
+    }
+
+    header img.logo {
+        width: 100px;
+        height: auto;
+    }
+
+    header img.photo {
+        width: 90px;
+        height: 100px;
+
+        object-fit: cover;
+    }
+
+    header .title {
+        flex: 1;
+        text-align: center;
+    }
+
+    header .title h1 {
+        font-size: 22px;
+        margin: 0;
+        font-weight: bold;
+    }
+
+    header .title h3, header .title h4 {
+        margin: 3px 0;
+    }
+
+    .details-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 30px;
+    }
+
+    .details-table td {
+        border: 1px solid #999;
+        padding: 6px;
+        font-size: 14px;
+        text-align: left;
+    }
+
+    table.course-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: -1px;
+    margin-bottom: -1px;
+    border: 1px solid #999;
+}
+
+table.course-table th, 
+table.course-table td {
+    padding: 8px;
+    font-size: 14px;
+    text-align: center;
+    border-right: 1px solid #999;
+}
+
+table.course-table th:last-child,
+table.course-table td:last-child {
+    border-right: none;
+}
+
+table.course-table tbody tr:last-child td {
+    border-bottom: 1px solid #999;
+}
+
+table.course-table th {
+    border-bottom: 1px solid #999;
+    background-color: rgb(195, 233, 221);
+    text-align: center;
+}
+
+table.course-table td {
+    border-top: none;
+}
+
+/* table.course-table tr {
+    border-bottom: 1px solid #eee;
+} */
+
+#sem{
+        margin-top: 0px;
+}
+#sem, #last {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 20px;
+        font-size: 14px;
+    }
+
+    #sem th, #sem td, #last th, #last td {
+        border: 1px solid #999;
+        padding: 8px;
+        text-align: center;
+        
+    }
+    .last-section {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        width: 900px;
+        margin: 30px auto;
+        font-size: 14px;
+    }
+
+    .last-section {
+    margin: 30px auto 10px;
+    }
+
+    .last-section .left {
+        text-align: left;
+    }
+
+    .last-section .center {
+        text-align: center;
+    }
+
+    .last-section .right {
+        text-align: center;
+    }
+
+    .last-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; /* align all three sections in one line */
+    margin-bottom: 5px;
+    }
+
+    .last-section .left,
+    .last-section .center,
+    .last-section .right {
+        display: flex;
+        flex-direction: column; /* stack image and text vertically */
+        justify-content: center; /* center content vertically */
+        align-items: center; /* center content horizontally */
+        text-align: center;
+    }
+
+    .remarks {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    }
+
+    .remarks h4 {
+        font-size: 14px;
+        margin: 0 10px;
+    }

@@ -1,0 +1,146 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f6ff;
+  display: flex;
+  justify-content: center;
+  padding: 60px 20px 20px;
+  margin: 0;
+}
+
+.progress-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #eee;
+  height: 3px;
+  z-index: 999;
+}
+
+.progress-bar {
+  height: 3px;
+  width: 0%;
+  background: #8b54ff;
+  transition: width 0.3s ease-in-out;
+}
+
+.form-container {
+  background: #fff;
+  width: 600px;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border-top: 6px solid #8b54ff;
+  transition: opacity 0.8s ease;
+  opacity: 1;
+}
+
+.form-container.fade-out {
+  opacity: 0;
+}
+
+.form-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.form-header h2 {
+  margin: 0;
+  font-size: 22px;
+  color: #8b54ff;
+}
+
+.clear-btn {
+  color: #ffb454;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.clear-btn:hover {
+  text-decoration: underline;
+}
+
+.form-group {
+  margin-bottom: 15px;
+  width: 100%;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.mandatory {
+  color: red;
+  font-weight: bold;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #8b54ff;
+  outline: none;
+  box-shadow: 0 0 8px rgba(139, 84, 255, 0.3);
+}
+
+.form-group input[type="file"] {
+  border: 1px dashed #8b54ff;
+  background: #fafafa;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.form-row {
+  display: flex;
+  gap: 15px;
+}
+
+.form-row .form-group {
+  flex: 1;
+}
+
+.btn-group {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.btn {
+  padding: 10px 20px;
+  font-size: 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 0 8px;
+}
+
+.btn-cancel {
+  background: #ffb454;
+  color: #fff;
+}
+
+.btn-submit {
+  background: #8b54ff;
+  color: #fff;
+}
+
+.btn-submit:hover {
+  background: #6c3ccc;
+}
+
+.btn-cancel:hover {
+  background: #e39f44;
+}
